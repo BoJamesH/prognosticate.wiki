@@ -1,1 +1,1 @@
-![image](https://github.com/BoJamesH/prognosticate/assets/128858490/6aecb3ce-bbcc-4733-b41e-70611f6d5eef)
+![image](https://github.com/BoJamesH/prognosticate/assets/128858490/6aecb3ce-bbcc-4733-b41e-70611f6d5eef)![image](https://github.com/BoJamesH/prognosticate/assets/128858490/cc784f2f-f69a-452b-a655-6470f4fb0f1e)
