@@ -4,4 +4,3 @@ MAIN USER PAGE:
 
 LANDING PAGE:
 
-![image](https://github.com/BoJamesH/prognosticate/assets/128858490/117adb58-0bae-4854-912f-6cc37546771d)
